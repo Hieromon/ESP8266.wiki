@@ -335,7 +335,7 @@ WiFi.send(channel, data)
 #### Parameters
 
 * channel - *int8_t*: Connection ID to be used for the transmission. If the current connection has no the connection ID, this parameter is not specified.
-* data - *uint8_t\**: The send data including the terminating null byte ('\0').
+* data - *uint8_t**: The send data including the terminating null byte ('\0').
 
 #### Returns
 
