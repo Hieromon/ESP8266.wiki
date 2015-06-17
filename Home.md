@@ -32,7 +32,7 @@ Also this library has a debug output facility can monitor the transmitted and re
     1. [SoftwareSerial](#softwareserial)
     2. [DebugSerial](#debugserial)
     3. [Increase the serial buffer size](#serialbuffersize)
-    4. [Sigal level between Adruino and ESP8266 module](#signallevel)
+    4. [Signal level between Arduino and ESP8266 module](#signallevel)
     5. [ESP8266 AT Command set instruction document](#atcommand)
 
 ## <a name="conditions">Conditions of ESP8266 module
@@ -496,7 +496,7 @@ In order to reliably operate the ESP8266 it is useful to increase the buffer siz
 
 [An article of HOBBY ELECRONICS]:http://www.hobbytronics.co.uk/arduino-serial-buffer-size "Article: Arduino Serial Port Buffer Size Mod"
 
-## <a name="signallevel">Sigal level between Adruino and ESP8266 module
+## <a name="signallevel">Signal level between Arduino and ESP8266 module
 
 Available operating voltage of ESP8266 is 3.0V to 3.6V (3.3V typical). Most ESP8266 module is not 5V tolerant. Using the ESP8266 module with a 5V Arduino requires the use of level shifting circuitry for RX and RST of the ESP8266 module. Level shift circuit to be connected in a properly, _[this article]_ can be useful. Anyway, connected by dividing resistors is the easiest.
 
