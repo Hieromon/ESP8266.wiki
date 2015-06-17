@@ -202,7 +202,7 @@ WiFi.isConnect(ssid)
 
 #### Parameters
 
-* ssid - *char\** : SID of the WiFi Access Point
+* ssid - *char**: SID of the WiFi Access Point
 
 #### Returns
 
@@ -277,7 +277,7 @@ WiFi.setup(conn, protocol, mux)
     `WIFI_CONN_CLIENT`: Client access  
     `WIFI_CONN_SERVER`: Server connection  
     `WIFI_CONN_PEER`: Client access by UDP connection  
-* protocol - *WIFI\_PRO*: Transfer protocol to be used in this connection.  
+* protocol - *WIFI_PRO*: Transfer protocol to be used in this connection.  
     `WIFI_PRO_TCP`: Uses TCP protocol  
     `WIFI_PRO_UDP`: Uses UDP protocol  
 
@@ -315,7 +315,7 @@ WiFi.connect(channel, address, port)
 #### Parameters
 
 * channel - *int8_t*: Connection ID, specify this parameter to a multi-connection.
-* address - *char\**: IP address of the peer
+* address - *char**: IP address of the peer
 * port - *uint16_t*: Port number
 
 #### Returns
@@ -354,9 +354,9 @@ WiFi.send(channel, address, port, data)
 ### Parameters
 
 * channel - *int8_t*: Connection ID to be used for the transmission.
-* address - _char*_: IP address
+* address - *char**: IP address
 * port - *uint16_t*: Port Number
-* data - _char*_: The send data including the terminating null byye ('\0').
+* data - *char**: The send data including the terminating null byye ('\0').
 
 #### Returns
 
@@ -376,7 +376,7 @@ WiFi.receive(channel, buffer, size, timeOut)
 #### Parameters
 
 * channel - *int8_t*: Connection ID
-* buffer - *uint8_t\**: Buffer to store the received data that header has been excluded '+PD:n'.
+* buffer - *uint8_t\**: Buffer to store the received data that header has been excluded `'+PD:n'`.
 * size - *uint16_t*: Buffer size
 * timeOut - Time-out scale, 0 without time-out
 
@@ -386,7 +386,7 @@ Received data length
 
 ## <a name="listen">listen()
 
-Starts the listening from selected connection. If the connection mode is single, No specify to the channel argument. When the reception starts it will analyze the `+IPAD` identifier from ESP8266, and returns data length necessary for receiving. Wait for the reception indefinitely when give zero to `timeOut` argument. If a timeout occurs return value will be zero.
+Starts the listening from selected connection. If the connection mode is single, No specify to the channel argument. When the reception starts it will analyze the `'+IPAD'` identifier from ESP8266, and returns data length necessary for receiving. Wait for the reception indefinitely when give zero to `timeOut` argument. If a timeout occurs return value will be zero.
 
 #### Syntax
 
@@ -404,7 +404,7 @@ The length of the data to be received
 
 ### Note
 
-Usually, the `listen` function is used in conjunction with the [read](#read) function. The WiFi reception, the sketch performs the `listen` function to the beginning. It will return the actual data length to be received and the sketch repeats the [read](#read) function for times of the length.
+Usually, the [listen](#listen) function is used in conjunction with the [read](#read) function. The WiFi reception, the sketch performs the [listen](#listen) function to the beginning. It will return the actual data length to be received and the sketch repeats the [read](#read) function for times of the length.
 
 ````Arduino
 int16_t	c;
