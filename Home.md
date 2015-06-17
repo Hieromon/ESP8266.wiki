@@ -73,22 +73,22 @@ ESP8266 class instance can be referred with the **WiFi** variable from your sket
 Reset ESP8266 module by either the external reset pin or RST command. Usually ESP8266 a power-on reset is enabled. This function is used to reset the ESP8266 module at any time during the execution of the sketch.  
 In hardware reset, this function along external signal resets the modules at any time in synchronization with the sketch run. In software reset, restart the module by AT+RST of AT command.
 
-### Syntax
+#### Syntax
 
 **WiFi.reset(rst)**
 
-### Parameters
+#### Parameters
 
 * rst - *WIFI_RESET*: One of the the following arguments:  
     `WIFI_RESET_HARD` : Resets using an external reset signal.  
     `WIFI_RESET_SOFT` : Restart the module in accordance with RST command.  
 
-### Returns
+#### Returns
 
 * true: Successful
 * false: Some error occurred
 
-### Notes
+#### Notes
 
 If the sketch uses the hardware reset for module resetting it wire the RST pin to Arduino. And it defines the below directive for RST signal in _ESP8266.h_ file.  
 Also the circuit wiring must be shift to 3.3V level. See details for [signal level shift](#signallevel).
