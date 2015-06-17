@@ -378,7 +378,7 @@ WiFi.receive(channel, buffer, size, timeOut)
 * channel - *int8_t*: Connection ID
 * buffer - *uint8_t**: Buffer to store the received data that header has been excluded `'+PD:n'`.
 * size - *uint16_t*: Buffer size
-* timeOut - Time-out scale, 0 without time-out
+* timeOut - *uint32_t*: Time-out scale, 0 without time-out
 
 #### Returns
 
