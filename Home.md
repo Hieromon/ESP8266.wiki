@@ -167,8 +167,8 @@ WiFi.join(ssid, pwd)
 
 #### Paramters
 
-* ssid - *char\** : SSID of the access point to be connected.
-* pwd - *char\** : Pass phrase for the SSID.
+* ssid - *char**: SSID of the access point to be connected.
+* pwd - *char**: Pass phrase for the SSID.
 
 #### Returns
 
