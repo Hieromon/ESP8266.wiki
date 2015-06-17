@@ -102,15 +102,15 @@ Also the circuit wiring must be shift to 3.3V level. See details for [signal lev
 
 Start ESP8266 communication. Sets baud rate for serial data transmission between Arduino and ESP8266.
 
-### Syntax
+#### Syntax
 
 **WiFi.begin(baudRate)**
 
-### Paramters
+#### Paramters
 
 * baudRate - *long*: Baud rate for communicating with ESP8266 module, uses a valid spped of 4800 to 115200. If you specify more than 19200, need to increase the serial buffer size.  
 
-### Returns
+#### Returns
 
 * true: Successful
 * false: Some error occurred
@@ -119,15 +119,15 @@ Start ESP8266 communication. Sets baud rate for serial data transmission between
 
 Disconnect from WiFi access point and close UART session with ESP3266 communication.
 
-### Syntax
+#### Syntax
 
 **WiFi.end()**
 
-### Parameters
+#### Parameters
 
 None
 
-### Return
+#### Return
 
 None
 
@@ -135,11 +135,11 @@ None
 
 Configuration WiFi mode, IP transfer mode and multiple connection mode.
 
-### Syntax
+#### Syntax
 
 WiFi.config(mode, mux, ipMode)
 
-### Paramters
+#### Paramters
 
 * mode - *WIFI_MODE*: An activity to intended of the ESP8266 operation.  
     `WIFI_MODE_STA` : Station  
@@ -152,7 +152,7 @@ WiFi.config(mode, mux, ipMode)
     `WIFI_IPMODE_NORMAL` : Normal  
     `WIFI_IPMODE_BARE` : Unvarnished transmission mode  
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_ERROR : Some error occurred
@@ -161,16 +161,16 @@ WiFi.config(mode, mux, ipMode)
 
 Connect to the WiFi access point.
 
-### Syntax
+#### Syntax
 
 WiFi.join(ssid, pwd)
 
-### Paramters
+#### Paramters
 
 * ssid - *char\** : SSID of the access point to be connected.
 * pwd - *char\** : Pass phrase for the SSID.
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_ERROR : Some error occurred
@@ -179,15 +179,15 @@ WiFi.join(ssid, pwd)
 
 Disconnect from the WiFi access point.
 
-### Syntax
+#### Syntax
 
 WiFi.disconnect()
 
-### Parameter
+#### Parameter
 
 None
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_ERROR : Some error occurred
@@ -196,15 +196,15 @@ None
 
 Inquire the connection establishment status with specified the access point.
 
-### Syntax
+#### Syntax
 
 WiFi.isConnect(ssid)
 
-### Parameters
+#### Parameters
 
 * ssid - *char\** : SID of the WiFi Access Point
 
-### Returns
+#### Returns
 
 * true : Connected
 * false : Not connected
@@ -213,16 +213,16 @@ WiFi.isConnect(ssid)
 
 Close the currently TCP/UPD active connection. Execute to either CIPCLOSE or CIPSERVER=0 of AT command, it is determined by the current connection type that is established by the [setup](#setup) function. When connection is the _WIFI_CONN_SERVER_ then `AT+CIPSERVER=0`, or the _WIFI_CONN_CLIENT_ then `AT+CIPCLOSE`.
 
-### Syntax
+#### Syntax
 
 WiFi.close()  
 WiFi.close(channel)
 
-### Parameters
+#### Parameters
 
 * channel - *int8_t*: Connection ID, If established connection is the single, this parameter will be no specified.
 
-### Returns
+#### Returns
 
 None
 
@@ -230,15 +230,15 @@ None
 
 Get current WiFi connection status.
 
-### Syntax
+#### Syntax
 
 WiFi.status()
 
-### Parameters
+#### Parameters
 
 None
 
-### Returns
+#### Returns
 
 The following values indicating the connection state.
 
@@ -251,15 +251,15 @@ The following values indicating the connection state.
 
 Get IP address and reports resulted IP address string.
 
-### Syntax
+#### Syntax
 
 WiFi.ip(mode)
 
-### Parameters
+#### Parameters
 
 mode - *WIFI_MODE*: Which would be notified `WIFI_MODE_STA` or `WIFI_MODE_AP`.
 
-### Returns
+#### Returns
 
 IP address character string which is specified by the mode parameter.
 
@@ -267,11 +267,11 @@ IP address character string which is specified by the mode parameter.
 
 Set the ESP8266 mode of making up the connection topology.
 
-### Syntax
+#### Syntax
 
 WiFi.setup(conn, protocol, mux)
 
-### Parameters
+#### Parameters
 
 * conn - *WIFI_CONN*: The following values indicating the connection topology.  
     `WIFI_CONN_CLIENT`: Client access  
@@ -281,7 +281,7 @@ WiFi.setup(conn, protocol, mux)
     `WIFI_PRO_TCP`: Uses TCP protocol  
     `WIFI_PRO_UDP`: Uses UDP protocol  
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_ERROR : Some error occurred
@@ -290,15 +290,15 @@ WiFi.setup(conn, protocol, mux)
 
 Start IP connection for server side with passive SYN. IP connection executed by AT+CIPSERVER command.
 
-### Syntax
+#### Syntax
 
 WiFi.server(port)
 
-### Parameters
+#### Parameters
 
 * port - *uint16_t*: Port number
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_CONNECT : A server connection has been started.
 * WIFI\_ERR\_ERROR : Some error occurred.
@@ -307,18 +307,18 @@ WiFi.server(port)
 
 Start the IP connection for client side.
 
-### Syntax
+#### Syntax
 
 WiFi.connect(address, port)  
 WiFi.connect(channel, address, port)  
 
-### Parameters
+#### Parameters
 
 * channel - *int8_t*: Connection ID, specify this parameter to a multi-connection.
 * address - *char\**: IP address of the peer
 * port - *uint16_t*: Port number
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_CONNECT : A server connection has been started.
 * WIFI\_ERR\_ERROR : Some error occurred.
@@ -327,17 +327,17 @@ WiFi.connect(channel, address, port)
 
 Send data with connection ID specified or without the connection ID.
 
-### Syntax
+#### Syntax
 
 WiFi.send(data)  
 WiFi.send(channel, data)
 
-### Parameters
+#### Parameters
 
 * channel - *int8_t*: Connection ID to be used for the transmission. If the current connection has no the connection ID, this parameter is not specified.
 * data - *uint8_t\**: The send data including the terminating null byte ('\0').
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_TIMEOUT : Time-out occurred
@@ -347,7 +347,7 @@ WiFi.send(channel, data)
 
 Sending data along with making a connection establishment.
 
-### Syntax
+#### Syntax
 
 WiFi.send(channel, address, port, data)
 
@@ -358,7 +358,7 @@ WiFi.send(channel, address, port, data)
 * port - *uint16_t*: Port Number
 * data - _char*_: The send data including the terminating null byye ('\0').
 
-### Returns
+#### Returns
 
 * WIFI\_ERR\_OK : Successful
 * WIFI\_ERR\_TIMEOUT : Time-out occurred
@@ -368,19 +368,19 @@ WiFi.send(channel, address, port, data)
 
 Start listening at the specified connection, and then stores the received data to the buffer. If the connection mode is single, no specify the channel argument.
 
-### Syntax
+#### Syntax
 
 WiFi.receive(buffer, size, timeOut)  
 WiFi.receive(channel, buffer, size, timeOut)
 
-### Parameters
+#### Parameters
 
 * channel - *int8_t*: Connection ID
 * buffer - *uint8_t\**: Buffer to store the received data that header has been excluded '+PD:n'.
 * size - *uint16_t*: Buffer size
 * timeOut - Time-out scale, 0 without time-out
 
-### Returns
+#### Returns
 
 Received data length
 
@@ -388,17 +388,18 @@ Received data length
 
 Starts the listening from selected connection. If the connection mode is single, No specify to the channel argument. When the reception starts it will analyze the `+IPAD` identifier from ESP8266, and returns data length necessary for receiving. Wait for the reception indefinitely when give zero to `timeOut` argument. If a timeout occurs return value will be zero.
 
-### Syntax
+#### Syntax
 
 WiFi.listen(channel, timeOut)  
 WiFi.listen(timeOut)
 
-### Parameters
+#### Parameters
 
 * channel - *int8_t*: Connection ID
 * timeOut - *uint32_t*: Time-out scale, 0 without time-out.
 
-### Returns
+#### Returns
+
 The length of the data to be received
 
 ### Note
@@ -425,15 +426,15 @@ while (len) {
 
 Return a character that was received from ESP8266.
 
-### Syntax
+#### Syntax
 
 WiFi.read()
 
-### Parameters
+#### Parameters
 
 None
 
-### Returns
+#### Returns
 
 The character read, or -1 if none is available.
 
@@ -441,15 +442,15 @@ The character read, or -1 if none is available.
 
 Get the number of bytes available for reading from ESP8266. This is data that's already arrived in the serial receive buffer.
 
-### Syntax
+#### Syntax
 
 WiFi.available()
 
-### Parameters
+#### Parameters
 
 None
 
-### Returns
+#### Returns
 
 The number of bytes available to read.
 
